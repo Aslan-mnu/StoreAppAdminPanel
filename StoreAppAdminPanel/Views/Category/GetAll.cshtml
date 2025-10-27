@@ -1,0 +1,13 @@
+﻿@model List<Category> 
+
+<h1>All Categories</h1>
+
+
+@foreach (var category in Model)
+{
+    <div class="card mt-3" style="width: 18rem;">
+        <div class="card-body">
+            <h5 class="card-title">@category.Name</h5>
+        </div>
+    </div>
+}
